@@ -2,13 +2,13 @@
   {
     "start": "36900-001",
     "end": "36900-130",
-    "price": 5,
+    "price": 3,
     "bairro": "Centro"
   },
   {
     "start": "36900-131",
     "end": "36900-166",
-    "price": 7,
+    "price": 5,
     "bairro": "Santo Antônio"
   },
   {
@@ -20,7 +20,7 @@
   {
     "start": "36900-281",
     "end": "36900-325",
-    "price": 7,
+    "price": 5,
     "bairro": "Petrina"
   },
   {
@@ -32,7 +32,7 @@
   {
     "start": "36900-351",
     "end": "36900-371",
-    "price": 7,
+    "price": 5,
     "bairro": "Coqueiro"
   },
   {
@@ -44,97 +44,97 @@
   {
     "start": "36900-381",
     "end": "36900-401",
-    "price": 7,
+    "price": 5,
     "bairro": "Colina"
   },
   {
     "start": "36902-000",
     "end": "36902-024",
-    "price": 7,
+    "price": 5,
     "bairro": "Santa Terezinha"
   },
   {
     "start": "36902-030",
     "end": "36902-057",
-    "price": 7,
+    "price": 5,
     "bairro": "Baixada"
   },
   {
     "start": "36902-060",
     "end": "36902-132",
-    "price": 7,
+    "price": 5,
     "bairro": "Pinheiro"
   },
   {
     "start": "36902-230",
     "end": "36902-317",
-    "price": 7,
+    "price": 5,
     "bairro": "Bom Pastor"
   },
   {
     "start": "36902-320",
     "end": "36902-398",
-    "price": 7,
+    "price": 5,
     "bairro": "Engenho da Serra"
   },
   {
     "start": "36904-000",
     "end": "36904-054",
-    "price": 7,
+    "price": 5,
     "bairro": "Santana"
   },
   {
     "start": "36904-150",
     "end": "36904-219",
-    "price": 7,
+    "price": 5,
     "bairro": "Alfa Sul"
   },
   {
     "start": "36904-380",
     "end": "36904-449",
-    "price": 8,
+    "price": 6,
     "bairro": "São Jorge"
   },
   {
     "start": "36904-461",
     "end": "36904-465",
-    "price": 8,
+    "price": 6,
     "bairro": "São Francisco de Assis"
   },
   {
     "start": "36906-001",
     "end": "36906-108",
-    "price": 8,
+    "price": 6,
     "bairro": "Santa Luzia"
   },
   {
     "start": "36906-120",
     "end": "36906-138",
-    "price": 8,
+    "price": 6,
     "bairro": "Todos os Santos"
   },
   {
     "start": "36906-150",
     "end": "36906-204",
-    "price": 8,
+    "price": 6,
     "bairro": "Lajinha"
   },
   {
     "start": "36906-240",
     "end": "36906-258",
-    "price": 8,
+    "price": 6,
     "bairro": "Bela Vista"
   },
   {
     "start": "36906-360",
     "end": "36906-411",
-    "price": 8,
+    "price": 6,
     "bairro": "Bom Jardim"
   },
   {
     "start": "36906-420",
     "end": "36906-429",
-    "price": 8,
+    "price": 6,
     "bairro": "Vila Deolinda"
   }
 ]
