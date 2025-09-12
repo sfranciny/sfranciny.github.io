@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Bolo de pote - Ninho com morango",
+    "category": "Bolos",
+    "price": 12.0,
+    "description": "Massa chiffon de chocolate 50% + creme de ninho com pedaços de morango",
+    "image": "./img/bolos/bolo-chocolate.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bolo de pote - Limão",
+    "category": "Bolos",
+    "price": 12.0,
+    "description": "massa chiffon branca + mousse de limão",
+    "image": "./img/bolos/bolo-limao.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Bolo de pote - Cenoura com chocolate",
+    "category": "Bolos",
+    "price": 12.0,
+    "description": "bolo de cenoura + brigadeiro de chocolate 50%",
+    "image": "./img/bolos/bolo-cenoura.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Morango do amor (tradicional)",
+    "category": "Doces",
+    "price": 12,
+    "description": "Morango envolto de brigadeiro de ninho + calda crocante de caramelo",
+    "image": "./img/doces/morango-do-amor.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Morango do amor (chocolate)",
+    "category": "Doces",
+    "price": 12,
+    "description": "Morango envolto de brigadeiro de chocolate + calda crocante de caramelo",
+    "image": "./img/doces/morango-do-amor-chocolate.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Caixa de trufas (caixa com 4)",
+    "category": "Doces",
+    "price": 10,
+    "description": "Sabores - limão, brigadeiro, ninho com nutella, maracujá trufado, sensação (colocar na observação até 4 sabores)",
+    "image": "./img/doces/trufa-caixa4.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Trufa Grande - Sensação (Unidade)",
+    "category": "Doces",
+    "price": 5.0,
+    "description": "Casquinha de chocolate + mousse de morango + geleia com pedaços de morango",
+    "image": "./img/doces/trufa-morango.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Trufa - Maracujá Trufado (Unidade)",
+    "category": "Doces",
+    "price": 5.0,
+    "description": "Casquinha de chocolate + trufado de mousse de maracujá com nutella",
+    "image": "./img/doces/trufa-maracuja.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Trufa - Limão (Unidade)",
+    "category": "Doces",
+    "price": 5.0,
+    "description": "Casquinha de chocolate branco + mousse cremoso de limão.",
+    "image": "./img/doces/trufa-limao.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Trufa - Ninho com nutella (Unidade)",
+    "category": "Doces",
+    "price": 5.0,
+    "description": "Casquinha de chocolate + brigadeiro de ninho com nutella",
+    "image": "./img/doces/trufa-ninho-com-nutella.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Trufa - Brigadeiro (Unidade)",
+    "category": "Doces",
+    "price": 5.0,
+    "description": "Casquinha de chocolate + brigadeiro de chocolate 50%",
+    "image": "./img/doces/trufa-brigadeiro.jpg"
+  }
+]
